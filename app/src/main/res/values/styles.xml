@@ -1,0 +1,13 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#146553</item>
+        <item name="android:windowBackground">#F7FAF8</item>
+        <item name="android:statusBarColor">#F7FAF8</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <item name="file_text" type="id"/>
+    <item name="task_input" type="id"/>
+    <item name="child_input" type="id"/>
+    <item name="tag_input" type="id"/>
+</resources>

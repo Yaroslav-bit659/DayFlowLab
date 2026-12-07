@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+    <application android:label="DayFlow Lab" android:theme="@style/AppTheme" android:allowBackup="false">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".files.FileActivity" android:exported="false"/>
+        <activity android:name=".camera.CameraActivity" android:exported="false"/>
+        <activity android:name=".room.TasksActivity" android:exported="false"/>
+        <activity android:name=".room.TaskDetailsActivity" android:exported="false"/>
+        <provider android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.photos" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/photo_paths"/>
+        </provider>
+    </application>
+</manifest>
